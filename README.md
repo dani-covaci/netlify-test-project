@@ -6,8 +6,8 @@ Static website for testing Git-based deployments on Netlify.
 
 ### GitHub Pages
 
-The site is deployed from the `main` branch by the GitHub Actions workflow in `.github/workflows/pages.yml`.
-After the workflow completes, it is available at:
+In repository **Settings > Pages**, select **GitHub Actions** as the build and deployment source. The workflow in `.github/workflows/pages.yml` then publishes updates automatically.
+After deployment completes, the site is available at:
 https://dani-covaci.github.io/netlify-test-project/
 
 ### Netlify
